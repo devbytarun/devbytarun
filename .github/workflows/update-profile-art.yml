@@ -30,7 +30,7 @@ jobs:
         run: python scripts/fetch_contributions.py
 
       - name: Render animated contribution graph SVG
-        run: python scripts/generate_streak_svg.py devbytarun contribution-graph.svg
+        run: python scripts/generate_streak_svg.py tarunships contribution-graph.svg
 
       - name: Commit updated art
         uses: stefanzweifel/git-auto-commit-action@v5

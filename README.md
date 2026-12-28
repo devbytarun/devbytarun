@@ -7,14 +7,14 @@
 <!-- animated contribution graph: real data, boxes reveal cell by cell
      (regenerated daily by .github/workflows/update-profile-art.yml) -->
 
-<h3><code>devbytarun@github ~ $ ./contributions.sh</code></h3>
+<h3><code>tarunships@github ~ $ ./contributions.sh</code></h3>
 
 <img src="./contribution-graph.svg" width="860" alt="Tarun Khadiya's GitHub contribution graph — auto-refreshed daily" />
 
 <br>
 <br>
 
-<h3><code>devbytarun@github ~ $ whoami</code></h3>
+<h3><code>tarunships@github ~ $ whoami</code></h3>
 
 <table>
 <tr>
@@ -26,13 +26,13 @@
 <br>
 <br>
 
-<h3><code>devbytarun@github ~ $ ./links.sh</code></h3>
+<h3><code>tarunships@github ~ $ ./links.sh</code></h3>
 
-<p><b>Full Stack Development · Student · Builder</b></p>
+<p><b>Python Backend &amp; AI | Forward Deployed AI Engineering | DSA • Open Source</b></p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliodevbytarun.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-devbytarun-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/devbytarun)
-[![Email](https://img.shields.io/badge/Email-devbytarun@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devbytarun@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliotarunships.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tarunships-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tarunships)
+[![Email](https://img.shields.io/badge/Email-tarunships@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarunships@gmail.com)
 
 <br>
 

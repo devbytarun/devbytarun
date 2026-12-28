@@ -19,7 +19,7 @@ PAD = 20
 TITLEBAR_H = 30
 KEY_X = PAD
 VAL_X = PAD + 92
-LINE_H = 20.5
+LINE_H = 18.5
 
 BG = "#0d1117"
 BG2 = "#111722"
@@ -32,27 +32,31 @@ GREEN = "#3fb950"
 ACCENT = "#22d3ee"
 
 # content model: tuples describing each row
-# ("host",)                    -> "devbytarun@github" + rule
+# ("host",)                    -> "tarunships@github" + rule
 # ("kv", key, value)           -> orange key + light value
 # ("sec", title)               -> blue "— title —" rule
 # ("bul", text)                -> green dot + light text
+# ("bul2", line1, line2)       -> green dot + wrapped two-line text
 # ("gap",)                     -> vertical space
 ROWS = [
     ("host",),
-    ("kv", "Current", "BCA Student @ RIET Jaipur"),
-    ("kv", "Focus", "Full Stack Development"),
-    ("kv", "Learning", "Java • MERN • DSA"),
-    ("kv", "Seeking", "Software Engineering Intern"),
+    ("kv", "Current", "Python Backend & AI Engineering"),
+    ("kv", "Focus", "Forward Deployed AI Engineering"),
+    ("kv", "Stack", "Python • FastAPI • PostgreSQL"),
+    ("kv", "Also", "TypeScript • React • Next.js"),
+    ("kv", "Practice", "DSA • Open Source"),
+    ("kv", "Seeking", "Software Engineering Internships"),
     ("gap",),
     ("sec", "Core Technologies"),
-    ("kv", "Frontend", "HTML • CSS • JavaScript • React"),
-    ("kv", "Backend", "Node.js • Express"),
-    ("kv", "Database", "MongoDB • MySQL"),
-    ("kv", "Tools", "Git • GitHub • VS Code"),
+    ("kv", "Backend", "Python • FastAPI • PostgreSQL • Redis"),
+    ("kv", "AI", "LLM APIs • RAG • Agents • LangGraph"),
+    ("kv", "Frontend", "TypeScript • React • Next.js"),
+    ("kv", "Tools", "Git • GitHub • Docker • VS Code"),
     ("gap",),
     ("sec", "Highlights"),
-    ("bul", "Building production-ready projects"),
-    ("bul", "Open to Software Engineering Internships"),
+    ("bul", "Building and shipping AI backend systems"),
+    ("bul", "Open-source contributor"),
+    ("bul2", "Open to software engineering internships", "& collaboration"),
 ]
 
 
@@ -84,19 +88,19 @@ parts = [
 for i, dotcol in enumerate(["#ff5f56", "#ffbd2e", "#27c93f"]):
     parts.append(f'<circle cx="{PAD + i*16}" cy="{TITLEBAR_H/2}" r="5" fill="{dotcol}"/>')
 parts.append(f'<text x="{W/2}" y="{TITLEBAR_H/2 + 4}" fill="{MUTED}" font-size="12" '
-             f'text-anchor="middle">devbytarun@github: ~$ neofetch</text>')
+             f'text-anchor="middle">tarunships@github: ~$ neofetch</text>')
 
-y = TITLEBAR_H + 30
+y = TITLEBAR_H + 24
 for i, row in enumerate(ROWS):
     kind = row[0]
     if kind == "gap":
-        y += LINE_H * 0.5
+        y += LINE_H * 0.45
         continue
     if kind == "host":
         inner = (f'<text x="{KEY_X}" y="{y:.1f}" font-size="14" font-weight="700">'
-                 f'<tspan fill="{GREEN}">devbytarun</tspan><tspan fill="{MUTED}">@</tspan>'
+                 f'<tspan fill="{GREEN}">tarunships</tspan><tspan fill="{MUTED}">@</tspan>'
                  f'<tspan fill="{ACCENT}">github</tspan></text>'
-                 f'<line x1="{KEY_X+96}" y1="{y-4:.1f}" x2="{W-PAD}" y2="{y-4:.1f}" '
+                 f'<line x1="{KEY_X+150}" y1="{y-4:.1f}" x2="{W-PAD}" y2="{y-4:.1f}" '
                  f'stroke="{FRAME}" stroke-opacity="0.8"/>')
     elif kind == "sec":
         title = esc(row[1])
@@ -112,13 +116,18 @@ for i, row in enumerate(ROWS):
         txt = esc(row[1])
         inner = (f'<circle cx="{KEY_X+3}" cy="{y-4:.1f}" r="2.5" fill="{GREEN}"/>'
                  f'<text x="{KEY_X+14}" y="{y:.1f}" fill="{INK}" font-size="12.5">{txt}</text>')
+    elif kind == "bul2":
+        txt1, txt2 = esc(row[1]), esc(row[2])
+        inner = (f'<circle cx="{KEY_X+3}" cy="{y-4:.1f}" r="2.5" fill="{GREEN}"/>'
+                 f'<text x="{KEY_X+14}" y="{y:.1f}" fill="{INK}" font-size="12.5">{txt1}</text>'
+                 f'<text x="{KEY_X+14}" y="{y+15.5:.1f}" fill="{INK}" font-size="12.5">{txt2}</text>')
     else:
         continue
     parts.append(rise(inner, i))
-    y += LINE_H
+    y += LINE_H + (15.5 if kind == "bul2" else 0)
 
 parts.append("</svg>")
 svg = "".join(parts)
-with open(OUT, "w") as f:
+with open(OUT, "w", encoding="utf-8") as f:
     f.write(svg)
 print("wrote", OUT, len(svg), "bytes;", W, "x", H, "content_bottom", round(y))
