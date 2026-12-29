@@ -30,9 +30,9 @@
 
 <p><b>Python Backend &amp; AI | Forward Deployed AI Engineering | DSA • Open Source</b></p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://portfoliotarunships.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://tarunkhadiya.site)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tarunships-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tarunships)
-[![Email](https://img.shields.io/badge/Email-tarunships@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarunships@gmail.com)
+[![Email](https://img.shields.io/badge/Email-tarunships@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devbytarun@gmail.com)
 
 <br>
 
